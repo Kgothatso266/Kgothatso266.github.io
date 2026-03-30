@@ -29,4 +29,10 @@ Become a skilled software developer adn build impactful systems while continousl
 
 
 Mock interview Video:
-[Watch Video](/.83ba8b14-077b-474c-8aec-adb5c0f832d5.mov)
+As part of my WIL, i have completed a mock interview to demonstrate my communication skills, confidence, adn understanding of technical concepts.
+
+[Watch mock interview Video](https://drive.google.com/file/d/1XQIfIY1ZAP3waemwwDJ1AuIBNFfWn50w/view?usp=sharing)
+
+Reflection:
+This mock interview helped me improve my confidence and communication skills. I practiced answering both technical and general interview questions.
+Throughout this experience, I learned the importance of clear communication, confidence and structuring my responses effectively. I also identifieed areas where i can improve particularly in explaining technical concepts more clearly.
