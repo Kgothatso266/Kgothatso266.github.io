@@ -25,3 +25,8 @@ Diploma in Information and Communication Technology
 
 🎯Carrer Goal:
 Become a skilled software developer adn build impactful systems while continously learning and imporving
+
+
+
+Mock interview Video:
+[Watch Video](/.83ba8b14-077b-474c-8aec-adb5c0f832d5.mov)
