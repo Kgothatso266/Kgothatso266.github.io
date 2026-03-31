@@ -8,7 +8,7 @@ Kgothatso Junior Kaole
 🏫Education:
 Cape Peninsula University of Technology
 Diploma in Information and Communication Technology
-2023-present
+2023-present(Final Year)
 
 👨‍💻Technical Skills:
 ☕Java(OOP, Polymorphism, GUI)<br>
