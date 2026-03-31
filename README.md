@@ -23,8 +23,13 @@ Diploma in Information and Communication Technology
 ⏲️Time Management<br>
 🪴Adaptability<br>
 
-🎯Carrer Goal:
-Become a skilled software developer adn build impactful systems while continously learning and imporving
+📁Projects:
+🛒E-Commerce Application
+🎩Student Enrollment System(With Database and User Roles)
+📱NSFAS Mobile App Redesign(UI/UX)
+
+🎯Career Goal:
+Become a skilled software developer and build impactful systems while continuously learning and imporving
 
 
 
