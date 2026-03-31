@@ -17,6 +17,7 @@ Diploma in Information and Communication Technology
 
 
 👨‍💻Technical Skills:<br>
+
 -☕Java(OOP, Polymorphism, GUI)<br>
 -🐍Python<br>
 -🐈‍⬛Git & Github<br>
@@ -24,6 +25,7 @@ Diploma in Information and Communication Technology
 
 
 💡🧠Soft Skills:<br>
+
 -🧑‍🤝‍🧑Teamwork<br>
 -🗣️Communication<br>
 -⏲️Time Management<br>
