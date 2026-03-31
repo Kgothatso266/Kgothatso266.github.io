@@ -2,8 +2,7 @@
 ---
 🧑‍🦱My Details:
 
-Kgothatso Junior Kaole
-
+-Kgothatso Junior Kaole
 -📧231285302@mycput.ac.za
 -📞0676452945
 ---
