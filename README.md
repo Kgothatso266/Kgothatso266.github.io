@@ -11,17 +11,17 @@ Diploma in Information and Communication Technology
 2023-present
 
 👨‍💻Technical Skills:
-☕Java(OOP, Polymorphism, GUI)
-🐍Python
-🐈‍⬛Git & Github
+☕Java(OOP, Polymorphism, GUI)<br>
+🐍Python<br>
+🐈‍⬛Git & Github<br>
 🗄️SQL
 
 
 💡🧠Soft Skills:
-🧑‍🤝‍🧑Teamwork
-🗣️Communication
-⏲️Time Management
-🪴Adaptability
+🧑‍🤝‍🧑Teamwork<br>
+🗣️Communication<br>
+⏲️Time Management<br>
+🪴Adaptability<br>
 
 🎯Carrer Goal:
 Become a skilled software developer adn build impactful systems while continously learning and imporving
