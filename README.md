@@ -31,14 +31,13 @@ Diploma in Information and Communication Technology
 -⏲️Time Management<br>
 -🪴Adaptability<br>
 
----
 
 📁Projects:
 
 -🛒E-Commerce Application<br>
 -🎩Student Enrollment System(With Database and User Roles)<br>
 -📱NSFAS Mobile App Redesign(UI/UX)<br>
----
+
 
 🎯Career Goal:
 
