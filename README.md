@@ -32,9 +32,9 @@ Diploma in Information and Communication Technology
 
 📁Projects:
 
--🛒E-Commerce Application
--🎩Student Enrollment System(With Database and User Roles)
--📱NSFAS Mobile App Redesign(UI/UX)
+-🛒E-Commerce Application<br>
+-🎩Student Enrollment System(With Database and User Roles)<br>
+-📱NSFAS Mobile App Redesign(UI/UX)<br>
 ---
 🎯Career Goal:
 
