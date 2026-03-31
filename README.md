@@ -1,9 +1,11 @@
 # Kgothatso266.github.io
 
-##🧑‍🦱My Details:
-
-###Kgothatso Junior Kaole\
+##🧑‍🦱My Details:\
+---
+###Kgothatso Junior Kaole
+---
 -📧231285302@mycput.ac.za
+---
 -📞0676452945
 
 ##🏫Education:\
