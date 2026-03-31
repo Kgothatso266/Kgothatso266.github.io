@@ -30,6 +30,7 @@ Diploma in Information and Communication Technology
 -🗣️Communication<br>
 -⏲️Time Management<br>
 -🪴Adaptability<br>
+
 ---
 
 📁Projects:
