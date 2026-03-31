@@ -1,6 +1,6 @@
 # Kgothatso266.github.io
 ---
-## 🧑‍🦱My Details:
+##🧑‍🦱My Details:
 
 ###Kgothatso Junior Kaole
 -📧231285302@mycput.ac.za
@@ -13,30 +13,30 @@ Cape Peninsula University of Technology
 Diploma in Information and Communication Technology
 2023-present(Final Year)
 ---
-## 🔧Skills:
+##🔧Skills:
 
 
-### 👨‍💻Technical Skills:
+###👨‍💻Technical Skills:
 -☕Java(OOP, Polymorphism, GUI)<br>
 -🐍Python<br>
 -🐈‍⬛Git & Github<br>
 -🗄️SQL
 
 
-### 💡🧠Soft Skills:
+###💡🧠Soft Skills:
 -🧑‍🤝‍🧑Teamwork<br>
 -🗣️Communication<br>
 -⏲️Time Management<br>
 -🪴Adaptability<br>
 ---
 
-## 📁Projects:
+##📁Projects:
 ---
 -🛒E-Commerce Application
 -🎩Student Enrollment System(With Database and User Roles)
 -📱NSFAS Mobile App Redesign(UI/UX)
 ---
-## 🎯Career Goal:
+##🎯Career Goal:
 
 Become a skilled software developer and build impactful systems while continuously learning and imporving
 ---
