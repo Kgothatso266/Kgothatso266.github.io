@@ -14,8 +14,8 @@ Diploma in Information and Communication Technology
 2023-present(Final Year)
 ---
 
-🔧Skills:
 
+🔧Skills:
 
 👨‍💻Technical Skills:<br>
 
