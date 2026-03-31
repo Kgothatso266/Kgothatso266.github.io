@@ -48,7 +48,7 @@ Diploma in Information and Communication Technology
 
 Become a skilled software developer and build impactful systems while continuously learning and imporving
 ---
-
+---
 
 Mock interview Video:
 As part of my **WIL**, i have completed a mock interview to demonstrate my communication skills, confidence, adn understanding of technical concepts.
