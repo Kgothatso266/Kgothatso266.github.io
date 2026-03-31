@@ -3,17 +3,20 @@
 ##🧑‍🦱My Details:\
 ---
 ###Kgothatso Junior Kaole
----
+
 -📧231285302@mycput.ac.za
----
+
 -📞0676452945
+---
 
 ##🏫Education:\
+
 Cape Peninsula University of Technology
 Diploma in Information and Communication Technology
 2023-present(Final Year)
-
+---
 ##Skills:
+
 
 ###👨‍💻Technical Skills:\
 -☕Java(OOP, Polymorphism, GUI)<br>
@@ -27,15 +30,18 @@ Diploma in Information and Communication Technology
 -🗣️Communication<br>
 -⏲️Time Management<br>
 -🪴Adaptability<br>
+---
 
 ##📁Projects:\
+---
 -🛒E-Commerce Application
 -🎩Student Enrollment System(With Database and User Roles)
 -📱NSFAS Mobile App Redesign(UI/UX)
-
+---
 ##🎯Career Goal:\
-Become a skilled software developer and build impactful systems while continuously learning and imporving
 
+Become a skilled software developer and build impactful systems while continuously learning and imporving
+---
 
 
 ##Mock interview Video:\
