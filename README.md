@@ -69,7 +69,7 @@ T - I needed to learn Markdown and use it to build a CV that actually looks prof
 
 A - At first i was a bit confused with the syntax, but I took time to test things out and see how headings, lists and spacing work. I structured my CV step by step. Making sure each         section like my skills and education was clear and not messy.
 
-R - In the end, I managed to create a clean CV that I am actualy proud of. I also picked up a new skill with markdown, and now Github does not feel as intimidating      as it did before
+R - In the end, I managed to create a clean CV that I am actualy proud of. I also picked up a new skill with markdown, and now Github does not feel as intimidating as it did before
 
 2. Reflection: Mock Interview Video
 
