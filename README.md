@@ -83,13 +83,13 @@ R - The fianl video showed me that I am more capable than i thought, but also hi
 
 3. Reflection: Using Github Pages
 
-S - Before this, I had no idea how to turn Github project into an actual website.
+__S__ - Before this, I had no idea how to turn Github project into an actual website.
 
-T - I needed to publish my portfolio using Github pages and make sure everything works propely.
+__T__ - I needed to publish my portfolio using Github pages and make sure everything works propely.
 
-A - I followed the setup process and played around with the settings until I understood how it works. I checked my link multiple times to make sure my portfolio displays correctly.
+__A__ - I followed the setup process and played around with the settings until I understood how it works. I checked my link multiple times to make sure my portfolio displays correctly.
 
-R - Seeing my work live as a website was actually satisfying. It made everything feel more real and professional. Now i understand how developers showcase their work, and I feel more        confident using Github beyond just submitting code.
+__R__ - Seeing my work live as a website was actually satisfying. It made everything feel more real and professional. Now i understand how developers showcase their work, and I feel more        confident using Github beyond just submitting code.
 
 
 
