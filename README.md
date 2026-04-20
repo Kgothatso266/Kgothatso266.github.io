@@ -68,6 +68,7 @@ S - I was required to create my CV using Markdown on Github, which is was a new 
 T - I needed to learn Markdown and use it to build a CV that actually looks professional and makes sense when someone reads it.
 
 A - At first i was a bit confused with the syntax, but I took time to test things out and see how headings, lists and spacing work. I structured my CV step by step. Making sure each         section like my skills and education was clear and not messy.
+
 R - In the end, I managed to create a clean CV that I am actualy proud of. I also picked up a new skill with markdown, and now Github does not feel as intimidating      as it did before
 
 2. Reflection: Mock Interview Video
@@ -77,6 +78,7 @@ S - Recording the mock interview felt a bit awkward at first because I am nkt us
 T - I had to present myself properly, answere questions clearly, and come accross as confident.
 
 A - I thought about the type of questions I could be asked and practiced how I would answere them. When recording, I focused on speaking clearly, not rushing and trying to sound natural     instead of memorised.
+
 R - The fianl video showed me that I am more capable than i thought, but also highlighted areas I can improve, like being more relaxed and confident and confident. It was a good reality     check for real interviews.
 
 3. Reflection: Using Github Pages
