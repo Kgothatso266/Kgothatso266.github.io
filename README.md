@@ -63,33 +63,33 @@ Throughout this experience, I learned the importance of clear communication, con
 
 1. Reflection: Coding CV in Markdown
 
-S - I was required to create my CV using Markdown on Github, which is was a new concept for me as i had never used markdown before.
+**S** - I was required to create my CV using Markdown on Github, which is was a new concept for me as i had never used markdown before.
 
-T - I needed to learn Markdown and use it to build a CV that actually looks professional and makes sense when someone reads it.
+**T** - I needed to learn Markdown and use it to build a CV that actually looks professional and makes sense when someone reads it.
 
-A - At first i was a bit confused with the syntax, but I took time to test things out and see how headings, lists and spacing work. I structured my CV step by step. Making sure each         section like my skills and education was clear and not messy.
+**A** - At first i was a bit confused with the syntax, but I took time to test things out and see how headings, lists and spacing work. I structured my CV step by step. Making sure             each section like my skills and education was clear and not messy.
 
-R - In the end, I managed to create a clean CV that I am actualy proud of. I also picked up a new skill with markdown, and now Github does not feel as intimidating as it did before
+**R** - In the end, I managed to create a clean CV that I am actualy proud of. I also picked up a new skill with markdown, and now Github does not feel as intimidating as it did before
 
 2. Reflection: Mock Interview Video
 
-S - Recording the mock interview felt a bit awkward at first because I am nkt used to speaking to a camera in a formal way.
+**S** - Recording the mock interview felt a bit awkward at first because I am nkt used to speaking to a camera in a formal way.
 
-T - I had to present myself properly, answere questions clearly, and come accross as confident.
+**T** - I had to present myself properly, answere questions clearly, and come accross as confident.
 
-A - I thought about the type of questions I could be asked and practiced how I would answere them. When recording, I focused on speaking clearly, not rushing and trying to sound natural     instead of memorised.
+**A** - I thought about the type of questions I could be asked and practiced how I would answere them. When recording, I focused on speaking clearly, not rushing and trying to sound            natural instead of memorised.
 
-R - The fianl video showed me that I am more capable than i thought, but also highlighted areas I can improve, like being more relaxed and confident and confident. It was a good reality     check for real interviews.
+**R** - The fianl video showed me that I am more capable than i thought, but also highlighted areas I can improve, like being more relaxed and confident and confident. It was a good             reality check for real interviews.
 
 3. Reflection: Using Github Pages
 
-__S__ - Before this, I had no idea how to turn Github project into an actual website.
+**S** - Before this, I had no idea how to turn Github project into an actual website.
 
-__T__ - I needed to publish my portfolio using Github pages and make sure everything works propely.
+**T** - I needed to publish my portfolio using Github pages and make sure everything works propely.
 
-__A__ - I followed the setup process and played around with the settings until I understood how it works. I checked my link multiple times to make sure my portfolio displays correctly.
+**A** - I followed the setup process and played around with the settings until I understood how it works. I checked my link multiple times to make sure my portfolio displays correctly.
 
-__R__ - Seeing my work live as a website was actually satisfying. It made everything feel more real and professional. Now i understand how developers showcase their work, and I feel more        confident using Github beyond just submitting code.
+**R** - Seeing my work live as a website was actually satisfying. It made everything feel more real and professional. Now i understand how developers showcase their work, and I feel            more confident using Github beyond just submitting code.
 
 
 
