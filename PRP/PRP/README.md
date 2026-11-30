@@ -231,3 +231,287 @@ The project repository and relevant contributions demonstrate development activi
 
 Project planning documents or task allocation records demonstrate how project activities and responsibilities were organized.
 
+
+# User Stories and Tasks
+
+## 1. Introduction
+
+User stories describe the functionality of a system from the perspective of the user or stakeholder. They help identify what the system should accomplish and why the functionality is important.
+
+For the BeeHive–Purple Bee Integration Project, user stories were used to describe the intended integration functionality and identify the development tasks required to support the project's objectives.
+
+The user stories and tasks cover database design, backend integration, frontend functionality, data validation, and testing.
+
+---
+
+## 2. User Stories
+
+### User Story 1: Transfer Information Between Systems
+
+**ID:** US-01
+
+**User Story:**
+
+As a user, I want relevant information from BeeHive to be transferred to Purple Bee so that I can access and manage the information within the integrated system.
+
+**Acceptance Criteria:**
+
+- Relevant information can be identified for transfer.
+- The information is transferred to the appropriate destination.
+- The transferred information maintains its required structure.
+- The integration handles transfer errors appropriately.
+
+---
+
+### User Story 2: Create Tasks in Purple Bee
+
+**ID:** US-02
+
+**User Story:**
+
+As a user, I want tasks originating from BeeHive to be created in Purple Bee so that I can manage them within the destination system.
+
+**Acceptance Criteria:**
+
+- The integration processes the relevant task information.
+- Tasks are created in the appropriate system.
+- Required task information is retained.
+- The integration provides an appropriate outcome when task creation succeeds or fails.
+
+---
+
+### User Story 3: Preserve Task Information
+
+**ID:** US-03
+
+**User Story:**
+
+As a user, I want task information to be preserved during integration so that important details are not lost when information is transferred between systems.
+
+**Acceptance Criteria:**
+
+- Required task attributes are identified.
+- Task information is mapped appropriately between systems.
+- Relevant information is stored correctly.
+- The transferred information maintains consistency with the original data.
+
+---
+
+### User Story 4: Maintain Data Integrity
+
+**ID:** US-04
+
+**User Story:**
+
+As a system administrator, I want the integration to validate incoming information so that incorrect or incomplete data does not compromise the database.
+
+**Acceptance Criteria:**
+
+- Required data fields are identified.
+- Incoming information is validated.
+- Invalid information is handled appropriately.
+- Database constraints support data integrity.
+- Valid information can be stored correctly.
+
+---
+
+### User Story 5: Prevent Duplicate Records
+
+**ID:** US-05
+
+**User Story:**
+
+As a user, I want the integration to prevent duplicate records so that the same information is not unnecessarily created multiple times.
+
+**Acceptance Criteria:**
+
+- Existing records can be checked where applicable.
+- Duplicate information can be identified.
+- Duplicate processing is prevented or handled appropriately.
+- The database maintains consistency.
+
+---
+
+### User Story 6: View and Interact With Integration Functionality
+
+**ID:** US-06
+
+**User Story:**
+
+As a user, I want an interface through which I can interact with the integration functionality so that I can access the relevant features without interacting directly with the database.
+
+**Acceptance Criteria:**
+
+- The interface provides access to relevant functionality.
+- Information is displayed in an understandable format.
+- The interface communicates relevant outcomes to the user.
+- The interface interacts with the backend appropriately.
+
+---
+
+### User Story 7: Handle Integration Errors
+
+**ID:** US-07
+
+**User Story:**
+
+As a user, I want integration errors to be handled appropriately so that I can understand when an operation has failed and the system can maintain reliable information.
+
+**Acceptance Criteria:**
+
+- Integration errors can be identified.
+- Errors are handled appropriately.
+- Relevant error information is recorded where required.
+- Failed operations do not compromise data integrity.
+
+---
+
+### User Story 8: Record Integration Activities
+
+**ID:** US-08
+
+**User Story:**
+
+As a system administrator, I want relevant integration activities to be recorded so that integration operations can be monitored, reviewed, and investigated when necessary.
+
+**Acceptance Criteria:**
+
+- Relevant integration activities are recorded.
+- Records contain appropriate information.
+- Integration outcomes can be reviewed.
+- Records support troubleshooting and monitoring.
+
+---
+
+## 3. Development Tasks
+
+### Database Design and Data Management — Kgothatso Kaole
+
+| Task ID | Task Description | Related User Story |
+|---|---|---|
+| DB-01 | Identify integration data requirements | US-01, US-02 |
+| DB-02 | Identify required database tables and attributes | US-02, US-03 |
+| DB-03 | Design the database schema | US-01, US-03 |
+| DB-04 | Define primary keys and foreign keys | US-03, US-04 |
+| DB-05 | Identify relationships between database entities | US-03 |
+| DB-06 | Implement appropriate data constraints | US-04 |
+| DB-07 | Consider validation and data integrity requirements | US-04 |
+| DB-08 | Support duplicate prevention through database design | US-05 |
+| DB-09 | Support integration record storage | US-08 |
+| DB-10 | Review database structure and test data | US-03, US-04, US-08 |
+
+### Backend Development and Integration — Kelly Nolte
+
+| Task ID | Task Description | Related User Story |
+|---|---|---|
+| BE-01 | Develop integration functionality | US-01 |
+| BE-02 | Implement task creation functionality | US-02 |
+| BE-03 | Implement data mapping between systems | US-03 |
+| BE-04 | Implement backend data validation | US-04 |
+| BE-05 | Handle duplicate processing | US-05 |
+| BE-06 | Implement communication between system components | US-01, US-02 |
+| BE-07 | Handle integration errors | US-07 |
+| BE-08 | Implement integration activity recording | US-08 |
+| BE-09 | Test backend functionality | US-01–US-08 |
+
+### Frontend Development and UI/UX — Thinna Booi
+
+| Task ID | Task Description | Related User Story |
+|---|---|---|
+| FE-01 | Design the integration user interface | US-06 |
+| FE-02 | Develop frontend components | US-06 |
+| FE-03 | Display relevant integration information | US-06 |
+| FE-04 | Connect frontend components to backend functionality | US-06 |
+| FE-05 | Display appropriate feedback to users | US-06, US-07 |
+| FE-06 | Review interface usability | US-06 |
+| FE-07 | Test frontend functionality | US-06, US-07 |
+
+### Integration and Testing — All Team Members
+
+| Task ID | Task Description | Related User Story |
+|---|---|---|
+| INT-01 | Verify compatibility between database and backend | US-01–US-05 |
+| INT-02 | Verify compatibility between backend and frontend | US-06 |
+| INT-03 | Test data transfer and storage | US-01–US-04 |
+| INT-04 | Test duplicate handling | US-05 |
+| INT-05 | Test error handling | US-07 |
+| INT-06 | Verify integration records | US-08 |
+| INT-07 | Identify and resolve integration issues | US-01–US-08 |
+| INT-08 | Review the final integrated functionality | US-01–US-08 |
+
+---
+
+## 4. Task Dependencies
+
+The development tasks depended on one another because the database, backend, and frontend formed interconnected components of the integration.
+
+The database design needed to identify the data requirements and structure before the backend could reliably interact with the stored information.
+
+The backend depended on the database structure to process and store integration data. The frontend depended on backend functionality to communicate with the integration and display relevant information.
+
+Testing and integration therefore required collaboration between team members to ensure that the individual components worked together correctly.
+
+---
+
+## 5. Individual Contribution
+
+My primary responsibility was the database design and data management component.
+
+My tasks included:
+
+- Identifying data requirements.
+- Designing the database schema.
+- Identifying database tables and attributes.
+- Defining relationships between entities.
+- Identifying primary keys and foreign keys.
+- Considering data validation and integrity.
+- Supporting the storage of integration information.
+- Reviewing the database structure.
+- Supporting database-related testing.
+
+My contribution was important because the database provided the structure required to store and manage the information involved in the integration.
+
+---
+
+## 6. Reflection
+
+Documenting user stories and tasks helped me understand how project requirements can be translated into smaller development activities.
+
+User stories provide a clearer understanding of the functionality required from the perspective of users and stakeholders, while tasks help identify the technical work needed to implement that functionality.
+
+As the database designer, I learned that database tasks should not be considered independently from the rest of the system. The database design needed to support the requirements of the integration and the functionality developed by the backend developer.
+
+Breaking the work into tasks also highlighted dependencies between team members. For example, database design and data requirements needed to align with backend functionality, while frontend development depended on the functionality exposed by the backend.
+
+In future projects, I would ensure that user stories are discussed and documented at the beginning of development, with clear acceptance criteria and tasks assigned to team members. This would improve planning, communication, accountability, and the ability to monitor progress throughout the project.
+
+---
+
+## 7. Evidence of User Stories and Tasks
+
+### Evidence 1: User Stories
+
+Documentation of the user stories identified for the BeeHive–Purple Bee integration project.
+
+This demonstrates the functional requirements identified for the project and the intended value of the integration to users.
+
+### Evidence 2: Task Breakdown
+
+Documentation showing how user stories were divided into smaller development tasks.
+
+This demonstrates how project requirements were translated into actionable development activities.
+
+### Evidence 3: Individual Task Contributions
+
+Evidence of database-related development activities, backend development, and frontend implementation.
+
+This demonstrates how responsibilities were divided between team members.
+
+### Evidence 4: Development Progress
+
+Relevant repository contributions, project documentation, or development artifacts.
+
+This demonstrates progress towards implementing the identified user stories and tasks.
+
+
+
