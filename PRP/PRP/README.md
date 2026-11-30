@@ -247,7 +247,4 @@ The following evidence can be added to demonstrate the team's responsibilities, 
 
 ![Project Planning](evidence/project-planning.png)
 
----
-
-*Note: The Agile Team Charter was formalized retrospectively. The roles and responsibilities described reflect the team's original division of work, while the communication practices and working agreements are documented to establish a formal team framework.*
 
