@@ -11,9 +11,9 @@
 
 The BeeHive–Purple Bee Integration Project focuses on integrating the BeeHive and Purple Bee systems to enable communication and functionality between the two platforms.
 
-The team was divided into individual responsibilities covering database design, backend development, and frontend/UI development. These responsibilities were established from the beginning of the project to allow each member to focus on their respective area of expertise while contributing towards the overall project objectives.
+The team was divided into individual responsibilities covering database design, backend development, and frontend/UI development. These responsibilities allowed each member to focus on their respective area while contributing towards the overall project objectives.
 
-Although the team had assigned responsibilities from the beginning, a formal Agile Team Charter was not initially documented. This charter was created retrospectively to formally document the team's roles, expectations, communication practices, and working agreements.
+The Agile Team Charter formalizes the team's roles, expectations, communication practices, and working agreements to establish a shared understanding of how the team collaborates and approaches project development.
 
 ---
 
@@ -79,14 +79,12 @@ Responsibilities included:
 - Developing frontend functionality.
 - Considering usability and user experience.
 - Maintaining visual consistency.
-- Connecting the frontend to the backend functionality.
+- Connecting the frontend to backend functionality.
 - Supporting frontend testing and improvements.
 
 ---
 
 ## 5. Team Values
-
-The team aimed to work according to the following values:
 
 ### Collaboration
 
@@ -132,16 +130,16 @@ The frontend and backend components also needed to work together to ensure that 
 
 ## 7. Working Agreements
 
-The following working agreements represent the expectations established for the team's collaboration and are documented retrospectively as part of the formal charter.
+The team established the following working agreements to support collaboration and project development:
 
-- Each team member should take responsibility for their assigned tasks.
-- Team members should communicate progress and challenges.
-- Technical issues should be communicated to the relevant team members.
-- Team members should assist one another when necessary.
-- Changes affecting other components should be communicated before implementation where possible.
-- Project work should be reviewed and tested before being considered complete.
-- All team members should contribute towards the overall project objective.
-- Project documentation should be maintained where necessary.
+- Each team member takes responsibility for their assigned tasks.
+- Team members communicate progress and challenges.
+- Technical issues are communicated to the relevant team members.
+- Team members assist one another when necessary.
+- Changes affecting other components are communicated before implementation where possible.
+- Project work is reviewed and tested before being considered complete.
+- All team members contribute towards the overall project objective.
+- Project documentation is maintained where necessary.
 
 ---
 
@@ -201,9 +199,9 @@ The team aimed to collaborate, communicate, take accountability, and work toward
 
 Reflecting on the project, I learned that having clearly assigned responsibilities is important for organizing team development work. From the beginning, our team had divided responsibilities between database design, backend development, and frontend/UI development. This helped each member understand their area of contribution.
 
-However, although these responsibilities were established, we did not initially have a formal Agile Team Charter documenting our roles, expectations, communication practices, and working agreements.
+However, we did not initially have a formal Agile Team Charter documenting our roles, expectations, communication practices, and working agreements.
 
-Creating the charter retrospectively helped me recognize the importance of documenting team agreements instead of relying only on verbal understanding. A formal charter could have provided a shared reference point for communication, accountability, resolving challenges, and managing dependencies between our individual components.
+Creating the charter helped me recognize the importance of documenting team agreements instead of relying only on verbal understanding. A formal charter provides a shared reference point for communication, accountability, resolving challenges, and managing dependencies between individual components.
 
 As the database designer, I also learned that my work was connected to the responsibilities of the backend developer. The database needed to support the requirements and functionality of the integration, which made communication and collaboration important.
 
@@ -213,38 +211,23 @@ In future projects, I would recommend creating a team charter at the beginning o
 
 ## 13. Evidence of Team Roles and Project Collaboration
 
-The following evidence can be added to demonstrate the team's responsibilities, collaboration, and project activities.
-
 ### Evidence 1: Team Responsibilities
 
-**Description:** Evidence showing the responsibilities allocated to the team members.
+Evidence showing the responsibilities allocated to the team members.
 
-**Purpose:** Demonstrates how responsibilities were divided between database design, backend development, and frontend/UI development.
-
-![Team Responsibilities](evidence/team-responsibilities.png)
+This demonstrates how responsibilities were divided between database design, backend development, and frontend/UI development.
 
 ### Evidence 2: Project Communication
 
-**Description:** Relevant communication between team members regarding project requirements, responsibilities, or technical decisions.
+Relevant communication between team members regarding project requirements, responsibilities, or technical decisions.
 
-**Purpose:** Demonstrates collaboration and communication during the project.
-
-![Project Communication](evidence/team-communication.png)
+This demonstrates collaboration and communication during the project.
 
 ### Evidence 3: GitHub Repository
 
-**Description:** Screenshot of the project repository and relevant contributions.
+The project repository and relevant contributions demonstrate development activities and project collaboration.
 
-**Purpose:** Demonstrates the team's development activities and project collaboration.
+### Evidence 4: Project Planning and Task Allocation
 
-![GitHub Repository](evidence/github-repository.png)
-
-### Evidence 4: Project Planning or Task Allocation
-
-**Description:** Screenshot of task allocation, project planning, or task tracking, where available.
-
-**Purpose:** Demonstrates how project activities and responsibilities were organized.
-
-![Project Planning](evidence/project-planning.png)
-
+Project planning documents or task allocation records demonstrate how project activities and responsibilities were organized.
 
