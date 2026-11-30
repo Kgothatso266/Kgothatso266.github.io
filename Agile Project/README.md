@@ -2,9 +2,7 @@
 
 ## 📜 Agile Team Charter
 
-> **Project:** BeeHive–Purple Bee Integration  
-> **Module:** PRP370  
-> **Team:** Integration Development Team
+> **Project:** BeeHive–Purple Bee Integration
 
 ---
 
