@@ -32,9 +32,9 @@ To develop a reliable, functional, and well-integrated solution that connects Be
 
 | Team Member | Role | Primary Responsibilities |
 |---|---|---|
-| **Kgothatso Kaole** | 🗄️ Database Design & Data Management | Database architecture, schema design, tables, relationships, constraints, data integrity and database documentation. |
+| **Kgothatso Kaole** | 🗄️ Database Design and Management& Data Analyst| Database architecture, schema design, tables, relationships, constraints, data integrity and database documentation. |
 | **Kelly Nolte** | ⚙️ Backend Development & Integration | Backend functionality, API development, system logic, communication between systems and backend integration. |
-| **Thinna Booi** | 🎨 UI/UX & Frontend Development | User interface design, user experience, frontend development and presentation of system functionality. |
+| **Thinna Booi** | 🎨 UI/UX & Frontend Development & Project and Documentation lead| User interface design, user experience, frontend development and presentation of system functionality. |
 
 ### 🧩 Team Structure
 
