@@ -513,6 +513,207 @@ Relevant repository contributions, project documentation, or development artifac
 
 This demonstrates progress towards implementing the identified user stories and tasks.
 
+# Product and Sprint Backlog
+
+## 1. Introduction
+
+The Product Backlog provides an overview of the functionality, requirements, and development tasks identified for the BeeHive–Purple Bee Integration Project.
+
+The backlog organizes the project work according to priority and the responsibilities of individual team members. It provides a structured overview of the work required to develop the database, backend, frontend, and integration components.
+
+The Sprint Backlog further divides the development work into smaller activities to support planning, implementation, testing, and review.
+
+---
+
+## 2. Product Backlog
+
+| ID | Backlog Item | Description | Priority | Responsible |
+|---|---|---|---|---|
+| PB-01 | Integration Requirements | Identify and understand the requirements of the integration. | High | All Team Members |
+| PB-02 | Database Design | Design the database structure required to support the integration. | High | Kgothatso Kaole |
+| PB-03 | Database Relationships | Define tables, attributes, primary keys, foreign keys, and relationships. | High | Kgothatso Kaole |
+| PB-04 | Data Integrity | Identify and implement appropriate data constraints and validation requirements. | High | Kgothatso Kaole |
+| PB-05 | Data Management | Ensure integration data can be stored and managed appropriately. | High | Kgothatso Kaole |
+| PB-06 | Backend Development | Develop the backend functionality required for the integration. | High | Kelly Nolte |
+| PB-07 | System Communication | Implement communication between the relevant system components. | High | Kelly Nolte |
+| PB-08 | Integration Processing | Develop functionality for processing information between the systems. | High | Kelly Nolte |
+| PB-09 | Frontend Development | Develop the interface required for user interaction. | Medium | Thinna Booi |
+| PB-10 | UI/UX Design | Design an interface that supports usability and accessibility. | Medium | Thinna Booi |
+| PB-11 | Integration Testing | Test the individual components and their interaction. | High | All Team Members |
+| PB-12 | Data Validation Testing | Verify the accuracy, consistency, and integrity of integration data. | High | Kgothatso Kaole / Kelly Nolte |
+| PB-13 | Error Handling | Identify and address errors that may occur during integration. | High | Kelly Nolte |
+| PB-14 | Final Integration | Ensure the database, backend, and frontend components work together. | High | All Team Members |
+| PB-15 | Documentation | Document relevant development activities, requirements, and project outcomes. | Medium | All Team Members |
+
+---
+
+## 3. Product Backlog Prioritization
+
+The backlog items were prioritized according to their importance to the overall project objectives and their dependencies on other components.
+
+### High Priority
+
+High-priority tasks focused on establishing the foundation and functionality required for the integration.
+
+These included:
+
+- Identifying integration requirements.
+- Designing and implementing the database.
+- Developing backend integration functionality.
+- Establishing communication between systems.
+- Maintaining data integrity.
+- Testing integration functionality.
+- Ensuring the components work together.
+
+### Medium Priority
+
+Medium-priority tasks focused on supporting usability, documentation, and improving the overall project experience.
+
+These included:
+
+- Frontend development.
+- UI/UX improvements.
+- User interaction and feedback.
+- Project documentation.
+
+---
+
+## 4. Sprint Backlog
+
+### Sprint 1: Requirements Analysis and Planning
+
+**Sprint Goal:** Identify the project requirements and establish the foundation for the integration development process.
+
+| Task ID | Task | Responsible |
+|---|---|---|
+| S1-01 | Analyse the integration requirements | All Team Members |
+| S1-02 | Identify the required data | Kgothatso Kaole |
+| S1-03 | Identify the database requirements | Kgothatso Kaole |
+| S1-04 | Identify backend functionality requirements | Kelly Nolte |
+| S1-05 | Identify frontend requirements | Thinna Booi |
+| S1-06 | Establish individual responsibilities | All Team Members |
+
+---
+
+### Sprint 2: Database Design and Development
+
+**Sprint Goal:** Develop the database structure required to support the integration.
+
+| Task ID | Task | Responsible |
+|---|---|---|
+| S2-01 | Design the database schema | Kgothatso Kaole |
+| S2-02 | Identify tables and attributes | Kgothatso Kaole |
+| S2-03 | Define primary keys and foreign keys | Kgothatso Kaole |
+| S2-04 | Establish database relationships | Kgothatso Kaole |
+| S2-05 | Implement database structures | Kgothatso Kaole |
+| S2-06 | Identify data integrity requirements | Kgothatso Kaole |
+| S2-07 | Review database design | Kgothatso Kaole |
+
+---
+
+### Sprint 3: Backend and Frontend Development
+
+**Sprint Goal:** Develop the backend and frontend components required to support the integration.
+
+| Task ID | Task | Responsible |
+|---|---|---|
+| S3-01 | Develop backend integration functionality | Kelly Nolte |
+| S3-02 | Implement system communication | Kelly Nolte |
+| S3-03 | Implement integration processing | Kelly Nolte |
+| S3-04 | Develop frontend components | Thinna Booi |
+| S3-05 | Implement user interface functionality | Thinna Booi |
+| S3-06 | Connect frontend functionality to the backend | Kelly Nolte / Thinna Booi |
+| S3-07 | Ensure backend functionality aligns with database requirements | Kgothatso Kaole / Kelly Nolte |
+
+---
+
+### Sprint 4: Testing and Integration
+
+**Sprint Goal:** Test the individual components and ensure that the integration functions as expected.
+
+| Task ID | Task | Responsible |
+|---|---|---|
+| S4-01 | Test database functionality | Kgothatso Kaole |
+| S4-02 | Test data validation | Kgothatso Kaole / Kelly Nolte |
+| S4-03 | Test backend functionality | Kelly Nolte |
+| S4-04 | Test frontend functionality | Thinna Booi |
+| S4-05 | Test communication between components | All Team Members |
+| S4-06 | Identify and resolve integration issues | All Team Members |
+| S4-07 | Review the final integration | All Team Members |
+| S4-08 | Document project outcomes | All Team Members |
+
+---
+
+## 5. Task Dependencies
+
+The project activities were interconnected and depended on the successful development of individual components.
+
+Database design and data requirements provided the foundation for backend development because the backend needed to interact with the database structure and manage integration data.
+
+Backend functionality was also required to support communication between the frontend and the integrated systems.
+
+Testing and final integration required collaboration between the team members to ensure that the database, backend, and frontend components were compatible and functioned together.
+
+---
+
+## 6. Individual Contribution
+
+My primary responsibility was database design and data management.
+
+My contributions to the backlog included:
+
+- Identifying database requirements.
+- Designing the database schema.
+- Identifying tables and attributes.
+- Defining primary keys and foreign keys.
+- Establishing relationships between database entities.
+- Considering data integrity and validation.
+- Supporting database implementation.
+- Reviewing database functionality.
+- Supporting integration testing from the database perspective.
+
+The database component was important because it provided the structure required for the integration to store and manage information correctly.
+
+---
+
+## 7. Reflection
+
+The Product and Sprint Backlog helped me understand the importance of organizing development work according to priorities, responsibilities, and dependencies.
+
+The product backlog provides an overview of the functionality and work required for the project, while the sprint backlog divides that work into smaller activities that can be approached systematically.
+
+As the database designer, I learned that database development needed to be planned alongside backend functionality because the backend depended on the database structure to process and store information.
+
+I also recognized the importance of identifying dependencies between tasks. Changes to the database structure could affect backend functionality, while changes to integration requirements could affect both database and backend development.
+
+A structured backlog would have made it easier to monitor progress, identify outstanding work, and communicate the status of tasks between team members.
+
+In future projects, I would ensure that the backlog is established at the beginning of the project, regularly reviewed, updated as requirements change, and used to track the progress of individual tasks throughout development.
+
+---
+
+## 8. Evidence of Product and Sprint Backlog
+
+### Evidence 1: Product Backlog
+
+The product backlog demonstrates the functionality and development tasks identified for the BeeHive–Purple Bee Integration Project.
+
+It provides an overview of the project requirements, priorities, and responsibilities.
+
+### Evidence 2: Sprint Planning
+
+Sprint planning documentation demonstrates how project activities were organized into smaller development phases.
+
+It provides an overview of the development goals and activities associated with each phase.
+
+### Evidence 3: Task Allocation
+
+Task allocation documentation demonstrates how development responsibilities were divided between the database, backend, and frontend components.
+
+### Evidence 4: Development Progress
+
+Project repository contributions, development artifacts, and task-tracking records demonstrate progress towards completing the identified backlog items.
+
 
 
 
