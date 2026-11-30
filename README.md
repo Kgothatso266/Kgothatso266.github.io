@@ -81,14 +81,15 @@ My studies have provided me with a foundation in information technology, softwar
 
 ## 📂 Academic & Development Projects
 
-### PRP370S – Agile Project Portfolio
+### Agile Project Portfolio
 
 **Project:** BeeHive × Purple Bee  
 **Assessment:** Portfolio of Evidence – Assessment 2
 
-This portfolio documents my contributions to the BeeHive × Purple Bee project, focusing on Agile project management practices, team collaboration, requirements documentation, user stories, backlogs and reflections.
+This portfolio documents my contributions to the BeeHive × Purple Bee project, focusing on Agile project management practices, team collaboration, requirements documentation and reflections on my learning.
 
-[View Assessment Portfolio](https://kgothatso266.github.io/Agile%20Project/)
+- [View Agile Project Portfolio](https://kgothatso266.github.io/Agile%20Project/)
+- [View Supporting Evidence](https://github.com/Kgothatso266/Kgothatso266.github.io/tree/main/Agile%20Project/Term-2-Evidence)
 
 
 
