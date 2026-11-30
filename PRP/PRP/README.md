@@ -715,6 +715,266 @@ Task allocation documentation demonstrates how development responsibilities were
 Project repository contributions, development artifacts, and task-tracking records demonstrate progress towards completing the identified backlog items.
 
 
+# Agile Logbook
 
+## 1. Introduction
+
+The Agile Logbook documents the development activities, progress, challenges, and reflections associated with the BeeHive–Purple Bee Integration Project.
+
+The logbook provides an overview of the work undertaken by the team, individual responsibilities, development activities, collaboration, and lessons learned throughout the project.
+
+My primary responsibility was database design and data management. My activities focused on identifying data requirements, designing the database structure, managing database components, and supporting the integration through database-related development and testing.
+
+---
+
+## 2. Project Activities and Progress
+
+### Activity 1: Project Planning and Role Allocation
+
+**Activity:** Project planning and team responsibilities.
+
+**Work undertaken:**
+
+- Discussed the project objectives and requirements.
+- Identified the main development areas.
+- Divided responsibilities between team members.
+- Established individual areas of focus.
+
+**My contribution:**
+
+I was responsible for database design and data management. My role involved identifying the data requirements and designing the database structure required to support the integration.
+
+**Outcome:**
+
+Individual responsibilities were established, allowing team members to focus on their respective development areas while contributing towards the overall project.
+
+---
+
+### Activity 2: Requirements Analysis
+
+**Activity:** Identifying database and integration data requirements.
+
+**Work undertaken:**
+
+- Analysed the information required by the integration.
+- Identified the data needed to support system functionality.
+- Considered how information would be stored and managed.
+- Identified database requirements relevant to the integration.
+
+**My contribution:**
+
+I focused on understanding the data requirements and determining how the database could support the functionality of the integration.
+
+**Outcome:**
+
+The identified data requirements provided direction for the database design and implementation.
+
+---
+
+### Activity 3: Database Design
+
+**Activity:** Designing the database structure.
+
+**Work undertaken:**
+
+- Identified the required database tables.
+- Defined attributes and data types.
+- Identified primary keys and foreign keys.
+- Established relationships between database entities.
+- Considered data integrity and database constraints.
+
+**My contribution:**
+
+I worked on the database design to ensure that the database structure could accommodate the information required by the integration.
+
+**Outcome:**
+
+The database structure was developed to support the project's data requirements and integration functionality.
+
+---
+
+### Activity 4: Database Implementation
+
+**Activity:** Implementing the database structure.
+
+**Work undertaken:**
+
+- Implemented the database structures.
+- Configured relevant database components.
+- Reviewed the database schema.
+- Examined the relationships between database entities.
+- Worked on maintaining consistency within the database.
+
+**My contribution:**
+
+I worked on implementing and reviewing the database structure to ensure that it aligned with the identified requirements.
+
+**Outcome:**
+
+The database implementation progressed towards supporting the integration and its data management requirements.
+
+---
+
+### Activity 5: Database Validation and Testing
+
+**Activity:** Reviewing database functionality and data integrity.
+
+**Work undertaken:**
+
+- Reviewed database tables and relationships.
+- Examined stored information.
+- Considered data validation requirements.
+- Reviewed database constraints and integrity.
+- Identified areas requiring further testing or improvement.
+
+**My contribution:**
+
+I focused on ensuring that the database structure and stored information could support reliable integration functionality.
+
+**Outcome:**
+
+The database was reviewed to identify possible issues and ensure that it supported the intended functionality.
+
+---
+
+### Activity 6: Collaboration and Integration
+
+**Activity:** Collaboration between database, backend, and frontend development.
+
+**Work undertaken:**
+
+- Considered the dependencies between the database and backend.
+- Discussed the data required by integration functionality.
+- Coordinated responsibilities between development areas.
+- Considered how individual components would work together.
+
+**My contribution:**
+
+I contributed from the database perspective by considering how the database structure and stored information would support backend functionality and the overall integration.
+
+**Outcome:**
+
+Collaboration helped improve understanding of the dependencies between the different components of the project.
+
+---
+
+### Activity 7: Project Review and Documentation
+
+**Activity:** Reviewing development activities and documenting project progress.
+
+**Work undertaken:**
+
+- Reviewed project responsibilities and development activities.
+- Identified areas of progress.
+- Reflected on challenges encountered.
+- Documented individual contributions.
+- Considered improvements for future projects.
+
+**My contribution:**
+
+I reviewed my database-related responsibilities and reflected on the work undertaken, challenges experienced, and lessons learned during development.
+
+**Outcome:**
+
+The review provided an opportunity to evaluate project activities and identify improvements to planning, collaboration, and documentation.
+
+---
+
+## 3. Challenges and Responses
+
+| Challenge | Impact | Response |
+|---|---|---|
+| Understanding integration data requirements | The database design depended on identifying the information required by the integration. | Analysed the requirements and considered the data needed to support the integration. |
+| Coordinating database and backend responsibilities | Database and backend functionality depended on one another. | Communicated and considered how the database structure would support backend functionality. |
+| Maintaining data consistency | Data needed to be structured and managed appropriately across the integration. | Considered database relationships, constraints, and validation requirements. |
+| Managing interconnected components | The database, backend, and frontend needed to work together. | Considered component dependencies and the importance of collaboration and integration testing. |
+| Documenting project progress | Maintaining a structured record of project activities and decisions was important for monitoring development. | Documented project activities, responsibilities, and reflections to provide a record of the development process. |
+
+---
+
+## 4. Individual Contribution
+
+My primary responsibility throughout the project was database design and data management.
+
+My contribution included:
+
+- Identifying database and integration data requirements.
+- Designing the database schema.
+- Identifying database tables and attributes.
+- Defining primary keys and foreign keys.
+- Establishing relationships between database entities.
+- Considering data integrity and validation.
+- Supporting database implementation.
+- Reviewing database functionality.
+- Supporting database-related testing.
+- Collaborating with the backend developer regarding data requirements.
+
+My work contributed to establishing the data foundation required for the BeeHive–Purple Bee integration.
+
+---
+
+## 5. Reflection
+
+Throughout the project, I gained a better understanding of how database design contributes to the development of an integrated system.
+
+I learned that database design involves more than creating tables and defining columns. It requires understanding the project's requirements, identifying relationships between entities, maintaining data integrity, and considering how other components interact with the database.
+
+One of the important lessons I learned was the importance of communication between team members. The database and backend components were closely connected, which meant that database decisions could affect backend functionality. Collaboration was therefore important to ensure that the database structure supported the requirements of the integration.
+
+I also recognized the importance of documenting project activities and maintaining a structured record of progress. Having a logbook makes it easier to track development activities, identify challenges, review decisions, and reflect on individual contributions.
+
+An area I would improve in future projects is maintaining project documentation and progress records consistently throughout development instead of relying on retrospective documentation. I would also recommend regularly reviewing task progress and communicating changes that could affect other components.
+
+Overall, the project helped me improve my understanding of database design, data management, integration dependencies, teamwork, and the importance of planning and documentation within an Agile development environment.
+
+---
+
+## 6. Evidence of Project Activities
+
+### Evidence 1: Database Structure
+
+The database structure demonstrates the tables, attributes, and components developed to support the integration.
+
+It provides evidence of my database design and implementation contribution.
+
+### Evidence 2: Database Schema and Relationships
+
+The database schema demonstrates the relationships between database entities, including primary keys and foreign keys.
+
+It provides evidence of the database design and the structural decisions made to support the integration.
+
+### Evidence 3: Database Implementation
+
+Database implementation artifacts demonstrate the practical development of the database structures and related components.
+
+They provide evidence of the implementation activities undertaken.
+
+### Evidence 4: Database Records
+
+Database records demonstrate information stored within the database and provide an overview of the data being managed.
+
+They support the review of database functionality and data management.
+
+### Evidence 5: GitHub Contributions
+
+Relevant GitHub repository contributions demonstrate development activities, changes, and documentation associated with my responsibilities.
+
+They provide evidence of my contribution to the project.
+
+### Evidence 6: Project Collaboration
+
+Relevant project communication, planning, or task allocation artifacts demonstrate collaboration between team members and the coordination of project responsibilities.
+
+They provide evidence of teamwork and project organization.
+
+---
+
+## 7. Conclusion
+
+The Agile Logbook documents the activities, responsibilities, challenges, and lessons learned during the BeeHive–Purple Bee Integration Project.
+
+It demonstrates my involvement in database design and data management while highlighting the importance of collaboration, communication, testing, documentation, and continuous improvement.
+
+The project strengthened my understanding of how database development contributes to an integrated system and how individual responsibilities depend on collaboration with other development components.
 
 
