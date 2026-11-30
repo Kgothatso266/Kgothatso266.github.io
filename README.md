@@ -81,6 +81,18 @@ My studies have provided me with a foundation in information technology, softwar
 
 ## 📂 Academic & Development Projects
 
+### PRP370S – Agile Project Portfolio
+
+**Project:** BeeHive × Purple Bee  
+**Assessment:** Portfolio of Evidence – Assessment 2
+
+This portfolio documents my contributions to the BeeHive × Purple Bee project, focusing on Agile project management practices, team collaboration, requirements documentation, user stories, backlogs and reflections.
+
+[View Assessment Portfolio](https://kgothatso266.github.io/Agile%20Project/)
+
+
+
+
 ### 🎓 1. Student Enrollment System
 
 **Project Type:** Academic Software Development Project
